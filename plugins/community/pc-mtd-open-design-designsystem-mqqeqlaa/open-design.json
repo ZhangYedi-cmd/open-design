@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "pc-mtd-open-design-designsystem-mqqeqlaa",
+  "title": "美团到餐 PC · MTD 通用（经营宝风格）— Open Design DesignSystem",
+  "version": "0.1.0",
+  "description": "> `od-design-system-project/v1` · Category: Enterprise & Operations · Surface: web > > 面向到餐 B 端 PC（**经营宝 / 经营参谋 / 数据看板**）高保真原型的可复用设计系统包。约束真实 `@ss/mtd-react3` 组件用法、经营宝内容区边界、容器层 token、自绘指标/图表/表格规则。",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
