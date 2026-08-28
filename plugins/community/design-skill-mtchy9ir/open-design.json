@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "design-skill-mtchy9ir",
+  "title": "智能掌柜 Design Skill",
+  "version": "0.1.0",
+  "description": "--- name: zhinengzhanggui-design description: 在没有设计稿的情况下，为智能掌柜（美团商家侧 AI 生意助手）产出手机端 HTML 页面原型。适用于：帮商家助手出一版聊天页/欢迎页原型、把一个经营问答场景画成可点开的页面、给需求评审或方案讨论垫一稿接近线上视觉的界面。产出是可直接在浏览器打开的原型稿，自带智能掌柜的品牌视觉（紫罗兰聊天世界、店员语气文案），无需另配设计资源。 user-invo",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
