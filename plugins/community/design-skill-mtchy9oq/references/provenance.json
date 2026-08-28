@@ -1,0 +1,19 @@
+{
+  "candidateId": "0a5fc118-0a70-4e21-bab2-e0ff4a58926f",
+  "projectId": "dfbc4cbc-397b-4c81-abac-c557cc52594a",
+  "runId": "a73b5d13-c88a-4b8b-82a0-ab2cae761071",
+  "conversationId": "e12c7c07-08c5-41b7-a238-cffb7ed3cac3",
+  "provenance": {
+    "summary": "Detected from SKILL.md after a successful run.",
+    "detectedAt": 1787892790840
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3372,
+      "copied": true
+    }
+  ]
+}
